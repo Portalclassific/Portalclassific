@@ -1,0 +1,8 @@
+{
+  "name": "Portal Classific - Simões Filho",
+  "description": "Um guia comercial completo para a cidade de Simões Filho, Bahia, com painel administrativo avançado.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
